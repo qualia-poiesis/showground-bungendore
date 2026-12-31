@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 69312,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-bungendore\\dist\\showground-bungendore.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-bungendore/dist/showground-bungendore.10d",
     "sha256": "122e73b50bd86b9d2862a5077adcb7efab2fe4d27d6a6bceec8634d3b49169e1"
   },
   "textures": {
