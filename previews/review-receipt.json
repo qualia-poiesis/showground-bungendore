@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 549824,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-bungendore\\dist\\showground-bungendore.10d",
+    "path": "showground-bungendore/dist/showground-bungendore.10d",
     "sha256": "c2e61eab231b45ff4b838070e951638178bad0ca91aeaf5256135096ada150ad"
   },
   "textures": {
     "asset_key": "outputs/showground-bungendore.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-bungendore\\dist\\showground-bungendore.hmc",
+    "hmc_path": "showground-bungendore/dist/showground-bungendore.hmc",
     "hmc_sha256": "bbb264854af73e3d82993676d9df3041198e8cc1a437c6759b4de6e9099d4f3b",
     "requested": 0,
     "resident": 0
