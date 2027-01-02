@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      246.75,
+      251.66314697265625,
       11.079999923706055,
-      246.75
+      251.66314697265625
     ],
     "bounds_min": [
-      -246.75,
-      0.0,
-      -246.75
+      -251.66314697265625,
+      -0.01589583232998848,
+      -251.66314697265625
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 984.9426879882812,
+    "camera_distance": 1004.5497436523438,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      5.539999961853027,
+      5.532052040100098,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 984.9426879882812,
+    "requested_camera_distance": 1004.5497436523438,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 3792,
-    "vertex_count": 1930,
+    "triangle_count": 40608,
+    "vertex_count": 20338,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 69312,
-    "path": "\\/?/<workspace>/poiesis/showground-bungendore/dist/showground-bungendore.10d",
-    "sha256": "122e73b50bd86b9d2862a5077adcb7efab2fe4d27d6a6bceec8634d3b49169e1"
+    "bytes": 549824,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-bungendore\\dist\\showground-bungendore.10d",
+    "sha256": "c2e61eab231b45ff4b838070e951638178bad0ca91aeaf5256135096ada150ad"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-bungendore.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-bungendore\\dist\\showground-bungendore.hmc",
+    "hmc_sha256": "bbb264854af73e3d82993676d9df3041198e8cc1a437c6759b4de6e9099d4f3b",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 150908,
-      "camera_distance_applied": 984.9426879882812,
-      "camera_distance_requested": 984.9426879882812,
+      "bytes": 674072,
+      "camera_distance_applied": 1004.5497436523438,
+      "camera_distance_requested": 1004.5497436523438,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        5.539999961853027,
+        5.532052040100098,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "3488f79b800526ddd311f9dd58c9b9e16c2f58d35c3d046db1aa57eefa1baecc",
-      "width": 2048
+      "height": 768,
+      "sha256": "1fa906c6972e547478781ba20c9826669f4d364e44efdc5cac4d027fd4b944ad",
+      "width": 768
     },
     {
-      "bytes": 108232,
-      "camera_distance_applied": 984.9426879882812,
-      "camera_distance_requested": 984.9426879882812,
+      "bytes": 662823,
+      "camera_distance_applied": 1004.5497436523438,
+      "camera_distance_requested": 1004.5497436523438,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.539999961853027,
+        5.532052040100098,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "c54412f5d3268b13e98b95bd54b97ead2d064f17133e08b95ff378bb5ce4755c",
-      "width": 2048
+      "height": 768,
+      "sha256": "c2358f3f34c68a42c4b2ceb98c629c647bfe955ab08fcf6051b6e149ffaa6ad5",
+      "width": 768
     },
     {
-      "bytes": 107699,
-      "camera_distance_applied": 984.9426879882812,
-      "camera_distance_requested": 984.9426879882812,
+      "bytes": 663244,
+      "camera_distance_applied": 1004.5497436523438,
+      "camera_distance_requested": 1004.5497436523438,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.539999961853027,
+        5.532052040100098,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "f4df1bdeb20669dcef482ce970167163c41141a5de2ee69eb88d94fd37419dcc",
-      "width": 2048
+      "height": 768,
+      "sha256": "5c53f7f7893340831f3c2b0411277c37a16370095efc3085ded02bd3848e13f8",
+      "width": 768
     }
   ]
 }
